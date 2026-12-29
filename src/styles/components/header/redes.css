@@ -1,0 +1,51 @@
+.redes {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: flex-end;
+
+  @media (--screen-lg) {
+    transform: translateY(4rem);
+  }
+
+  &__link {
+    --w: 3.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    width: var(--w);
+    height: var(--w);
+    @mixin shadow .2rem;
+    transition: box-shadow .3s ease;
+    /* animation */
+    &:nth-child(1) {
+      transform: translateY(-100%);
+      opacity: 0;
+      animation: red-1 .5s forwards 1s;
+    }
+    &:nth-child(2) {
+      transform: translateY(100%);
+      opacity: 0;
+      animation: red-1 .5s forwards 1.5s;
+    }
+
+    @keyframes red-1 {
+      to {
+        transform: translateY(0%);
+        opacity: 1;
+      }
+    }
+
+    &:hover {
+      @media (--hover) {
+        @mixin shadow-invert .2rem;
+      }
+    }
+
+    svg {
+      --w: 2.2rem;
+      width: var(--w);
+    }
+  }
+}

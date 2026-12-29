@@ -1,0 +1,23 @@
+
+@custom-media --screen-xs (width >= 360px);
+@custom-media --screen-sm (width >= 576px);
+@custom-media --screen-md (width >= 720px);
+@custom-media --screen-lg (width >= 992px);
+@custom-media --screen-2lg (width >= 1024px);
+@custom-media --screen-xl (width >= 1200px);
+@custom-media --screen-xxl (width >= 1440px);
+@custom-media --screen-xxxl (width >= 1920px);
+
+@custom-media --hover (hover: hover);
+
+:root {
+
+  /*--------- Colors ------- */
+
+  /*---------- Fonts ----------- */
+  --font-p: "Gumela", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-s: "Poppins", cursive;
+
+  /*---------- Utilites ---------*/
+  --max-with: 1366px;
+}

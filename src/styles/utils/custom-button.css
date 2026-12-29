@@ -1,0 +1,26 @@
+.custom-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  width: 11.5rem;
+  padding: 1rem 0;
+  transition: box-shadow .3s ease;
+  cursor: pointer;
+  text-transform: uppercase;
+  @mixin shadow .2rem;
+
+  &:hover {
+    @media (--hover) {
+      @mixin shadow-invert .2rem;
+    }
+  }
+
+  @media (--screen-lg) {
+    width: 17rem;
+    font-size: 1.4rem;
+    letter-spacing: .1rem;
+    padding: 1.3rem 0;
+  }
+}

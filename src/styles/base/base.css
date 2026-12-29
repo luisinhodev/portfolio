@@ -1,0 +1,46 @@
+html {
+  font-size: 62.5%;
+  background-color: #303030;
+
+  scrollbar-width: thin;
+}
+
+body {
+  font-family: var(--font-p);
+  font-size: 1.6rem;
+
+  &.overflow {
+    overflow: hidden;
+  }
+
+  background-color: var(--color-bg-900);
+  color: var(--color-gray-300);
+  max-width: var(--max-with);
+  width: 100%;
+  margin-inline: auto;
+
+  &[data-theme] { /* see transition */
+    .header__menu-logo
+    /* .circle__child */
+   {
+      transition: all .4s ease;
+    }
+  }
+}
+
+[class$="container"],
+.container {
+  width: 90%;
+  max-width: calc(var(--max-with) - 240px);
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  padding:0;
+  margin: 0;
+}

@@ -1,0 +1,39 @@
+/* pseudo */
+@define-mixin pseudo $w, $h {
+  content: '';
+  position: absolute;
+  width: $w;
+  height: $h;
+  @mixin-content;
+}
+
+/* media */
+@define-mixin media $w {
+  @media (width >= $w) {
+    @mixin-content;
+  }
+}
+
+/* shadow */
+@define-mixin shadow $d {
+  box-shadow: -$d -$d $d var(--color-white-rgba),
+                $d $d $d var(--color-dark-rgba);
+}
+
+@define-mixin shadow-invert $d {
+  box-shadow: $d $d $d var(--color-white-rgba),
+                -$d -$d $d var(--color-dark-rgba);
+}
+
+/* grid */
+@define-mixin grid-cols $columns, $space, $fr {
+  display: grid;
+  gap: $space;
+  grid-template-columns: repeat($columns, $fr);
+}
+
+@define-mixin grid-rows $rows, $space, $fr {
+  display: grid;
+  gap: $space;
+  grid-template-rows: repeat($rows, $fr);
+}

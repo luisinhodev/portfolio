@@ -1,0 +1,54 @@
+{
+  "name": "portfolio-web-site",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "svg-sprite-generate": "rimraf ./public/images/sprite.svg && svg-sprite-generate -d ./src/assets/svgs -o ./public/images/sprite.svg",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "cssnano": "^7.0.6",
+    "postcss": "^8.4.47",
+    "postcss-custom-media": "^11.0.5",
+    "postcss-import": "^16.1.0",
+    "postcss-load-config": "^6.0.1",
+    "postcss-mixins": "^12.1.2",
+    "postcss-nested": "^7.0.2",
+    "postcss-preset-env": "^10.0.9",
+    "rimraf": "^6.1.2",
+    "sharp": "0.33.5",
+    "svg-sprite-generator": "^0.0.7",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.7",
+    "vite-plugin-image-optimizer": "^2.0.3",
+    "vite-plugin-minify": "^2.0.1",
+    "vite-plugin-pug": "^0.4.1",
+    "vsgo": "^0.0.4"
+  },
+  "postcss": {
+    "parser": false,
+    "map": false,
+    "plugins": {
+      "postcss-import": {},
+      "postcss-mixins": {},
+      "postcss-custom-media": {},
+      "autoprefixer": {},
+      "postcss-nested": {},
+      "postcss-preset-env": {
+        "stage": 4,
+        "preserve": true,
+        "features": {
+          "nesting-rules": true
+        }
+      },
+      "cssnano": {
+        "preset": "default"
+      }
+    }
+  },
+  "packageManager": "yarn@4.12.0"
+}

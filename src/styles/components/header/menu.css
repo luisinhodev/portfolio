@@ -1,0 +1,38 @@
+.menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: var(--color-bg-800);
+  width: 95%;
+  padding: 2rem;
+  border: .1rem solid var(--color-white-rgba);
+  margin-top: 0rem;
+  clip-path: polygon(100% 0, 100% 0, 100% 0%, 100% 0%);
+  transition: clip-path .4s ease-in-out;
+
+  &-active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+
+  @media (--screen-xs) {
+    width: 33.24rem;
+  }
+
+  @media (--screen-sm) {
+    width: 40.24rem;
+  }
+
+  @media (--screen-md) {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+    position: unset;
+    background-color: unset;
+    width: unset;
+    padding: unset;
+    border: unset;
+    clip-path: unset;
+  }
+
+}

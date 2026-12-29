@@ -1,0 +1,49 @@
+.social {
+  display: grid;
+  row-gap: .3rem;
+  text-align: center;
+  @mixin shadow .2rem;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+
+  @media (--screen-md) {
+    row-gap: unset;
+    height: 12rem;
+  }
+
+  &__icon {
+    svg {
+      @media (--screen-md) {
+        max-width: 100%;
+        width: 3rem;
+        height: auto;
+      }
+    }
+  }
+
+  &__name {
+    font-size: 1.3rem;
+  }
+
+  &__box-button {
+    color: var(--color-green-600);
+    font-weight: 700;
+  }
+
+  &__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: .5rem;
+    transition: text-shadow .3s ease;
+
+    > .icon {
+      transform: translateY(.4rem);
+    }
+
+    &:hover {
+      /* text-shadow: 0rem 0rem .8rem var(--color-green-600); */
+      text-decoration: underline;
+    }
+  }
+}

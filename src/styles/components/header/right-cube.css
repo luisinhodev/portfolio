@@ -1,0 +1,100 @@
+.cube {
+  --w: 3rem;
+  width: var(--w);
+  height: var(--w);
+  position: absolute;
+  left: 90%;
+  top: 105%;
+  transform-style: preserve-3d;
+  transform: rotateX(-30deg) rotateY(35deg);
+  /* animation: spin 10s infinite linear; */
+  z-index: 1;
+
+  @keyframes spin {
+    50% {
+      transform: rotateX(160deg) rotateY(360deg);
+    }
+    80% {
+      transform: rotateX(360deg) rotateY(160deg);
+    }
+  }
+
+  @media (--screen-sm) {
+    left: 100%;
+    --w: 5rem;
+  }
+  @media (--screen-md) {
+    left: 90%;
+  }
+  @media (width >= 850px) {
+    top: 110%;
+    left: 100%;
+  }
+  @media (--screen-2lg) {
+    left: 110%;
+  }
+
+  &__face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg-800);
+
+    &--front {
+      transform: translateZ(1.5rem);
+      background-image: url('/images/ts.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: translateZ(2.5rem);
+      }
+    }
+
+    &--left {
+      transform: rotateY(-90deg) translateZ(-1.5rem);
+      background-image: url('/images/pug.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: rotateY(-90deg) translateZ(-2.5rem);
+      }
+    }
+
+    &--back {
+      transform: translateZ(-1.5rem) rotateY(180deg);
+      background-image: url('/images/figma.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: translateZ(-2.5rem) rotateY(180deg);
+      }
+    }
+
+    &--right {
+      transform: rotateY(-90deg) translateZ(1.5rem);
+      background-image: url('/images/css.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: rotateY(-90deg) translateZ(2.5rem);
+      }
+    }
+
+    &--top {
+      transform: translateY(-1.5rem) rotateX(90deg);
+      background-image: url('/images/js.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: translateY(-2.5rem) rotateX(90deg);
+      }
+    }
+
+    &--bottom {
+      transform: translateY(1.5rem) rotateX(-90deg);
+      background-image: url('/images/html.png');
+      background-size: cover;
+      @media (--screen-sm) {
+        transform: translateY(2.5rem) rotateX(-90deg);
+      }
+    }
+  }
+}

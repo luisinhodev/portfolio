@@ -1,0 +1,17 @@
+[data-theme=light] {
+  --color-bg-800: #d0d2d0; /**/
+  --color-bg-900: rgb(216, 214, 232); /**/
+  --color-gray-100: #F6F6F6;
+  --color-gray-200: #262829;
+  --color-gray-300: #262829; /**/
+  --color-gray-500: #656868;
+  --color-green-600: #2BB767; /**/
+  --color-green-rgba: #2bb767; /**/
+  --color-white-rgba: rgba(249, 249, 249, 0.851); /**/
+  --color-white-rgba-200: #BEC2C3;
+  --color-dark-rgba: rgba(0, 0, 0, 0.4); /**/
+  --color-line-900: rgba(0, 0, 0, 0.4392); /**/
+  --color-scroll-track: #a5a5a5;
+  --color-scroll-thumb: #585d5d;
+  --color-input-error: #f1cfd6;
+}

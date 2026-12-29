@@ -1,0 +1,89 @@
+.skills {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.3rem;
+
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition:
+    transform 0.6s ease-in-out,
+    opacity 0.8s ease-in-out;
+
+  &[data-scroll="xd"] {
+    /* opacity: 1; */
+    transform: scaleY(1);
+  }
+
+  @media (--screen-sm) {
+    font-size: 1.6rem;
+  }
+
+  &__div {
+    display: flex;
+    gap: 2.4rem;
+  }
+
+  &__span {
+    position: relative;
+    display: block;
+    margin-right: 1rem;
+
+    &::after {
+      content: "->";
+      position: absolute;
+      width: max-content;
+      font-weight: 700;
+      color: var(--color-green-600);
+      left: 110%;
+      top: 0;
+    }
+  }
+
+  &__paragraph {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__languje {
+    margin-right: 0.5rem;
+    font-weight: 700;
+    &.html {
+      color: #e34f26;
+    }
+    &.css {
+      color: #663399;
+    }
+    &.javascript {
+      color: #f7df1e;
+    }
+    &.typescript {
+      color: #3178c6;
+    }
+    &.react {
+      color: #61dbfb;
+    }
+    &.vue {
+      color: #41b883;
+      &-and {
+        margin-left: 0.5rem;
+        color: var(--color-gray-300);
+      }
+    }
+    &.node {
+      color: #339933;
+    }
+    &.express {
+      color: #2c2c2c;
+    }
+    &.nest {
+      color: #e0234e;
+    }
+    &.next {
+      color: #000000;
+
+      &-js {
+        color: #ffffff;
+      }
+    }
+  }
+}

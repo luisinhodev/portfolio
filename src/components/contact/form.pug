@@ -1,0 +1,30 @@
+form.form#form
+  .form__field
+    input.form__input#input-clientname(type="text", autocomplete="off" placeholder="" name="clientname")
+    span.form__span#span-clientname Nombre
+    span.form__error#error-clientname El nombre debe tener mas 3 caracteres
+
+  .form__field
+    input.form__input#input-lastname(type="text", autocomplete="off" placeholder="" name="lastname")
+    span.form__span#span-lastname Apellido
+    span.form__error#error-lastname El apellido debe tener mas 3 caracteres
+
+  .form__field
+    input.form__input#input-email(type="email", autocomplete="off" placeholder="" name="email")
+    span.form__span#span-email Correo
+    span.form__error#error-email Email no valido
+
+  .form__field
+    textarea.form__input#input-message.textarea(autocomplete="off" placeholder="" name="message")
+    span.form__span#span-message.form__span--textarea Mensage
+    span.form__error#error-message El mensage debe tener mas 5 caracteres
+
+  .form__field
+    button.form__button.custom-button#button-submit(type="submit")
+      span.form__button-text Enviar
+      include loading
+    .form__validated-content
+      span.form__validated
+        img.form__validated-img(src="/images/error.png", alt="error")
+        p Mensaje enviado
+        img.form__validated-img(src="/images/error.png", alt="error")

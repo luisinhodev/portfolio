@@ -1,0 +1,30 @@
+
+mixin menu(section)
+  a(href="#luisinhodev")#logo.logo
+    img(src="/images/logo-light.png", alt="Luisinho Dev" loading="lazy")
+
+  .menu#menu
+    nav.nav
+      if section == 'header'
+        a(style="--h:1" data-href="#about").nav__link Sobre mí
+        a(style="--h:2" data-href="#langs").nav__link Lengujes y Herramientas
+        a(style="--h:3" data-href="#projects").nav__link Proyectos
+        a(style="--h:4" data-href="#contact").nav__link Contactame
+      else if section == 'footer'
+        a(data-href="#luisinhodev").nav__link Luisinho Dev
+        a(data-href="#about").nav__link Sobre mí
+        a(data-href="#langs").nav__link Lengujes y Herramientas
+        a(data-href="#projects").nav__link Proyectos
+
+
+    if section == 'header'
+    .dark-light
+      button.dark-light__button#dark-light
+        hola
+        svg
+
+  if section == 'header'
+  .burgger#burgger
+    .burgger__line
+    .burgger__line
+    .burgger__line

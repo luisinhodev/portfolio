@@ -1,0 +1,73 @@
+.introduce {
+  margin-top: 2.5rem;
+
+  /* animation */
+  opacity: 0;
+  transform-origin: left;
+  transform: scale(.5);
+  animation: introduce 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+
+  @keyframes introduce {
+    to {
+      opacity: 1;
+      transform: scale(1)
+    }
+  }
+
+  &__hello {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+
+    svg {
+      --w: 2rem;
+      width: var(--w);
+      margin-left: .5rem;
+      color: var(--color-green-600);
+    }
+  }
+
+  &__name {
+    margin-bottom: .5rem;
+    margin-left: -.6rem;
+
+    @media (--screen-lg) {
+      font-size: 6rem;
+    }
+  }
+
+  &__span {
+    color: var(--color-green-600);
+  }
+
+  &__profetion {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+
+    @media (--screen-lg) {
+      font-size: 2rem;
+    }
+
+    &::before,
+    &::after {
+      color: var(--color-green-600);
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    &::before {
+      content: '<';
+    }
+
+    &::after {
+      content: '/>';
+    }
+  }
+
+  &__buttons {
+    margin-top: 4.4rem;
+    display: grid;
+    @mixin grid-cols 2, 1rem, max-content;
+  }
+}

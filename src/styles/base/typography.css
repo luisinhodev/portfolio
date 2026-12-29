@@ -1,0 +1,40 @@
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.2;
+  font-size: 4.5rem;
+}
+
+h2 {
+  font-size: 3rem;
+
+  @media (--screen-md) {
+    font-size: 3.5rem;
+  }
+}
+
+a {
+  text-decoration: none;
+}
+
+.gumela-regular {
+  font-family: "Gumela", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.gumela-bold {
+  font-family: "Gumela", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}

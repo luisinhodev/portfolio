@@ -1,0 +1,57 @@
+include utils/index
+
+header.header.section#luisinhodev
+  section.header__menu-logo
+    .header__container-menu.container
+      +menu('header')
+  section.header__content.container
+    section.header__left
+      include components/header/left
+    section.header__right
+      include components/header/right
+
+main.about.container.section#about
+  .about__box-title
+    h2.about__title.gumela-bold Sobre
+      span.about__span  mí
+  section.about__left
+    include components/about/image
+  section.about__right
+    include components/about/paragraph
+
+section.langs.container.section#langs
+  .langs__box-title
+    h2.langs__title.gumela-bold Lengujes y <br>
+      span Herramientas
+  section.langs__content
+    section.langs__left
+      include components/skills/left
+    section.langs__right
+      include components/skills/right
+
+section.projects.container.section#projects
+  .projects__box-title
+    h2.projects__title.gumela-bold
+      span Mis
+      |  Proyectos
+  .projects__content
+    include components/projects/card
+  include components/projects/popup
+
+section.contact.container.section#contact
+  section.contact__left
+    include components/contact/title
+    include components/contact/social
+  section.contact__right
+    include components/contact/form
+
+footer.footer.container
+  section.footer__menu-logo
+    +menu('footer')
+  section.footer__content
+    include components/header/redes
+    .footer__content-dev
+      .footer__box-copy
+        span.copy &#169;
+        span.footer__copyright.gumela-bold Copyright
+      p.footer__luisinho Luisinho Dev Desarrollador Web

@@ -1,0 +1,38 @@
+.dark-light {
+  display: flex;
+  justify-content: flex-end;
+
+  &__button {
+    @mixin shadow-invert .2rem;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: space-between;
+    padding: .3rem .5rem;
+    position: relative;
+    width: 6rem;
+    cursor: pointer;
+
+    &::before {
+      --w: 2.2rem;
+      content: '';
+      border-radius: 50%;
+      width: var(--w);
+      height: var(--w);
+      background-color: var(--color-bg-800);
+      @mixin shadow .2rem;
+      position: absolute;
+      left: .4rem;
+      top: .1rem;
+      transition: left .2s ease;
+    }
+
+    &--active::before {
+      left: 3.4rem;
+    }
+
+    svg {
+      --w: 1.8rem;
+      width: var(--w);
+    }
+  }
+}

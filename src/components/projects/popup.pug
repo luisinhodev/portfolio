@@ -1,0 +1,28 @@
+dialog#dialog
+  .p-cont
+    header.p-header#header-dialog
+      .p-header__box-buttons
+        button.p-header__button#btn-dialog-plus Detalles del proyecto
+          .p-header__button-box-plus
+            .p-header__button--line.one
+            .p-header__button--line.two#line-button-details
+        button.p-header__button#btn-dialog-close
+          .p-header__button-box-close
+            .p-header__button--line
+            .p-header__button--line
+      .container-details#container-details
+        //- content ts
+    section.p-content-slider#slider-content
+      section.p-slider#slider
+        //- content ts
+      button.p-content-slider__button.p-content-slider__button--left#btn-slider-left
+        svg(width="40")
+          use(href="/images/sprite.svg#slide-arrow-left")
+        //- include ../icons/arrow-left
+      button.p-content-slider__button.p-content-slider__button--right#btn-slider-right
+        svg(width="40")
+          use(href="/images/sprite.svg#slide-arrow-right")
+        //- include ../icons/arrow-right
+  footer.p-footer#dialog-footer
+    span#dialog-num-footer 1
+    span / 3

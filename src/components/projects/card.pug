@@ -1,0 +1,22 @@
+for project, i in projects
+  article(class=`card card-${i}`)
+    .card__box-img
+      img(src=`${ project.image }`, alt=`${ project.title }`)
+    .card__box-img-footer
+      img(src=`/images/projects/footer-project-dark.png`, alt=`${ project.title }`)
+    footer.card__footer
+      .card__content
+        h3.card__title.gumela-bold= project.title
+        .card__container-info
+          .card__date.gumela-regular
+            span.gumela-bold= project.date.day
+            | #{ project.date.of }
+            strong.gumela-bold= project.date.month
+            | #{ project.date.year }
+          .card__desc
+            p.gumela-regular= project.desc
+          .card__box-button
+            button.card__button.gumela-bold.btn-card(data-project=`${ i }`) Ver
+              svg(width="14" height="14").img
+                use(href="/images/sprite.svg#btn-arrow-card")
+              //- img(src="/images/arrow-top.svg", alt="icon arrow-top")
