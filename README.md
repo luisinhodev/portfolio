@@ -1,12 +1,12 @@
 # Luisinho Dev — Portfolio
 
-\<p align="center">
-&#x20; \<img src="public/images/portfolio.png" alt="Luisinho Dev Portfolio Preview" width="100%" />
-\</p>
+<p align="center">
+&#x20; <img src="public/images/portfolio.png" alt="Luisinho Dev Portfolio Preview" width="100%" />
+</p>
 
-\<h3 align="center"> Personal portfolio showcasing my work as a Web Developer & UX/UI Designer. \</h3>
+<h3 align="center"> Personal portfolio showcasing my work as a Web Developer & UX/UI Designer. </h3>
 
-\<p align="center"> \<a href="[https://luisinho.dev](https://luisinho.dev)">Live Demo\</a> · \<a href="[https://github.com/luisinhodev](https://github.com/luisinhodev)">GitHub Profile\</a> \</p>
+<p align="center"> <a href="[https://luisinho.dev](https://luisinho.dev)">Live Demo</a> · <a href="[https://github.com/luisinhodev](https://github.com/luisinhodev)">GitHub Profile</a> </p>
 
 ---
 
@@ -122,6 +122,6 @@ Then deploy the generated `dist/` directory.
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; Designed and developed with care by \<strong>Luisinho Dev\</strong>.
-\</p>
+</p>
